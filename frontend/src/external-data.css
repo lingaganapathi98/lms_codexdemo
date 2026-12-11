@@ -1,0 +1,15 @@
+.external-data { background: #e8ece3; padding: 80px 0 90px; }
+.external-description { color: #596456; margin-bottom: 28px; }
+.table-scroll { overflow-x: auto; max-width: 100%; background: #f8f8f2; border: 1px solid #cbd4c7; }
+.table-scroll:focus-visible, .external-data button:focus-visible { outline: 3px solid #aa643e; outline-offset: 4px; }
+.table-scroll table { border-collapse: collapse; width: 100%; min-width: 950px; text-align: left; }
+.table-scroll caption { text-align: left; padding: 20px; font-weight: 700; color: #354434; }
+.table-scroll th, .table-scroll td { padding: 16px 20px; border-top: 1px solid #dce2d8; font-size: 14px; }
+.table-scroll thead { background: #d8e1d2; color: #354434; }
+.table-scroll tbody tr:nth-child(even) { background: #eff2eb; }
+.table-scroll tbody tr:hover { background: #e4eadf; }
+.table-scroll tbody th { white-space: nowrap; }
+.external-data button { border: 0; cursor: pointer; font-family: inherit; }
+.external-data .load-users { margin-bottom: 24px; max-width: 100%; }
+.external-data button:disabled { cursor: wait; opacity: .7; }
+@media (max-width: 600px) { .external-data { padding: 65px 0; } .external-data .load-users { width: 100%; } }

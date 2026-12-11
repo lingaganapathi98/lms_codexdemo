@@ -1,0 +1,9 @@
+# LMS document chatbot
+
+The home page's **Ask the PDF** form sends questions to `POST /api/chatbot`. Start the API and frontend as described in `backend/README.md` and `frontend/README.md`, open the home page, and select **Ask the PDF**. No API key or external service is required.
+
+The assistant is intentionally limited: it recognizes a small set of question formats and returns verbatim passages from `LMSPrd.pdf` with their page number. For example, ask “What is the learner journey?”, “What are the certificate requirements?”, or “What is the proposed course catalog?”. The catalog passage identifies prices as proposed and subject to approval. The assistant does not infer answers, interpret arbitrary wording, or combine multiple questions. Questions outside its supported formats receive exactly `Data in PDF file is insufficient to answer this question.` This can also happen when the PDF contains an answer but the question is phrased differently.
+
+The index in `backend/lms-pdf-index.json` contains the complete seven-page text returned by the local PDF reader MCP server. The API selects passages using curated question patterns and exact boundaries, and checks SHA-256 hashes of both the PDF and index on each request. If either is missing or differs from the reviewed version, it returns HTTP 503 rather than using stale or unverified content. Invalid or over-1,000-character questions return HTTP 400.
+
+If the PDF changes, read every page using the PDF reader MCP server, replace the index with its complete output, review the question patterns and passage boundaries against the new document, update both hashes in `backend/chatbot.js`, and run the API tests. The MCP server is a development tool; the running API uses the checked-in index, not a live MCP connection. Run `npm test` in `backend` to test supported and unsupported questions.

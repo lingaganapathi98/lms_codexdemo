@@ -1,0 +1,3 @@
+#!/bin/sh
+# Git runs this from the worktree root.
+node quality-hooks/check.mjs

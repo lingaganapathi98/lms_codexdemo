@@ -1,0 +1,12 @@
+{
+  "name": "lms-pdf-reader-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test.js" },
+  "engines": { "node": ">=16" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.0.1",
+    "pdf-parse": "1.1.1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "learning-space-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js", "check:db": "node check-database.js", "migrate:accounts": "node migrate-accounts.js", "test": "node --test" },
+  "dependencies": { "express": "^4.21.2", "pg": "^8.13.1" }
+}

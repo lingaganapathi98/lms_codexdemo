@@ -1,0 +1,8 @@
+.chatbot { padding-top: 70px; padding-bottom: 70px; }
+.chatbot h2 { max-width: 800px; }
+.chatbot form { display: grid; gap: 10px; max-width: 650px; }
+.chatbot label { font-weight: 700; }
+.chatbot textarea { width: 100%; min-height: 100px; padding: 12px; border: 1px solid #728171; font: inherit; resize: vertical; }
+.chatbot button { border: 0; cursor: pointer; justify-self: start; }
+.chatbot button:disabled { opacity: .7; cursor: wait; }
+.chatbot :is(textarea, button):focus-visible { outline: 3px solid #aa643e; outline-offset: 2px; }

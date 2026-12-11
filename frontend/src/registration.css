@@ -1,0 +1,11 @@
+.registration-page { min-height: 100vh; padding: 40px 6%; background: #e8ece3; }
+.registration-card { max-width: 650px; margin: auto; background: #f8f8f2; padding: clamp(24px, 6vw, 56px); }
+.registration-card h1 { font-size: clamp(40px, 6vw, 60px); line-height: 1; letter-spacing: -.04em; margin: 16px 0; }
+.registration-back { display: inline-flex; min-height: 44px; align-items: center; text-decoration: underline; margin-bottom: 24px; }
+.registration-card form { display: grid; gap: 10px; margin-top: 28px; }
+.registration-card label { font-weight: 700; margin-top: 10px; }
+.registration-card input, .registration-card select, .registration-card textarea { font: inherit; min-height: 48px; border: 1px solid #728171; padding: 10px 12px; background: white; color: #252c25; width: 100%; }
+.registration-card :is(input, select, textarea, button):focus-visible { outline: 3px solid #aa643e; outline-offset: 2px; }
+.registration-card button { margin-top: 16px; border: 0; cursor: pointer; font-family: inherit; }
+.registration-card button:disabled { opacity: .7; cursor: wait; }
+.form-error { color: #9b2525; } .form-success { color: #285f35; }
